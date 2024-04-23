@@ -41,8 +41,8 @@ const counter = ref(0);
 const someObject = reactive({ a: 0, b: 'text' });  // or maybe ref, depends on the use case 
 ```
 
-To modify a `ref` in JavaScript, you assign to the value property. That is, to update the counter, we would do e.g. `counter.value += 1`. For a reactive, just update the member value as normal (`someObject.a = 2`).
-However, inside of the template you don't need the `.value` for a `ref` - that is, you can just do e.g. `counter += 1`.
+To modify a `ref` in JavaScript, you assign to the value property. That is, to update the counter, we would write `counter.value += 1`. For a reactive, just update the member value as normal (`someObject.a = 2`).
+However, inside of the template you don't need the `.value` for a `ref` - that is, you can just do `counter += 1`.
 
 ### Computed properties
 
